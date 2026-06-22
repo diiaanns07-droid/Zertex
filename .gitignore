@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+*.pyc
+__pycache__/
+backend/.env
+*.env
+tgbot/.env
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+pubspec.lock (optional - usually OK to keep for apps)
+*.iml
+.idea/
+
+# Android / Gradle
+mobile/android/.gradle/
+mobile/android/local.properties
+*.keystore
+*.jks
+
+# General
+build/
+*.zip
+.DS_Store

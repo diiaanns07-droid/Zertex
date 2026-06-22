@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:PATH = \"C:\\\\flutter\\\\bin;\" + $env:PATH; flutter doctor 2>&1 | Select-String \"Android\")",
+      "Bash(Get-ChildItem -Recurse -Path .)",
+      "Bash(Select-Object -First 100 FullName)",
+      "Bash(flutter pub *)",
+      "Bash(flutter analyze *)",
+      "Bash(mkdir \"C:\\\\Users\\\\LEGION\\\\Desktop\\\\zertex\\\\mobile\\\\lib\\\\theme\")",
+      "Bash(xcopy \"C:\\\\Users\\\\LEGION\\\\Desktop\\\\zertex\\\\mobile\" \"C:\\\\Users\\\\LEGION\\\\Desktop\\\\zertex\\\\mobile_clean\\\\\" /E /I /EXCLUDE:\"C:\\\\Users\\\\LEGION\\\\Desktop\\\\zertex\\\\exclude.txt\" 2>&1 && echo \"xcopy done\")",
+      "Bash(py --version)",
+      "Bash(py -c ' *)",
+      "Bash(py -m py_compile \"C:\\\\Users\\\\LEGION\\\\Desktop\\\\zertex\\\\tgbot\\\\bot_prod.py\")"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\LEGION\\Desktop\\zertex\\mobile\\lib"
+    ]
+  }
+}
